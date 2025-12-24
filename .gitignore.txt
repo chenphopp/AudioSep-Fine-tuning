@@ -1,0 +1,8 @@
+# datasets & checkpoints
+dataset/
+checkpoint/
+
+# (optional) common ML artifacts
+*.ckpt
+*.pt
+*.bin
